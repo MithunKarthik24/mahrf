@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+requests
+sentence-transformers
+transformers
+torch
+faiss-cpu
+rank-bm25
+wikipedia
+duckduckgo-search
+PyMuPDF
+scikit-learn
